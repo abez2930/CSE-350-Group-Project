@@ -745,6 +745,13 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
 
+        // Open dropdown with the keyboard
+        selectedInput.addEventListener("keydown", event => {
+            if (event.key === "Enter" || event.key === " " || event.key === "ArrowDown") {
+                event.preventDefault();
+                selectedInput.click();
+            }
+        });
 
         // Search and filter cities
         filterInput.addEventListener("input", () => {
