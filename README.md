@@ -3,8 +3,11 @@
 ## Running the application
 
 1. Create the `weather_data` database and `cities` table by running `schema.sql`.
-2. Configure the MySQL connection with `DB_HOST`, `DB_USER`, `DB_PASSWORD`, and
-   `DB_NAME` environment variables if the local defaults do not match your setup.
+2. Set your MySQL password in the `DB_PASSWORD` environment variable before
+   running `importCities.js` or `server.js` (PowerShell:
+   `$env:DB_PASSWORD="yourpassword"`; Mac/Linux: `export DB_PASSWORD="yourpassword"`).
+   `DB_HOST`, `DB_USER`, and `DB_NAME` can also be set if the defaults
+   (`localhost`, `root`, `weather_data`) don't match your setup.
 3. Install dependencies with `npm install`, import `cities.csv` with
    `node importCities.js`, and start the application with `node server.js`.
 4. Open [http://localhost:3000](http://localhost:3000). The server fetches
