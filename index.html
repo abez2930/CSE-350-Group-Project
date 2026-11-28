@@ -10,7 +10,6 @@
         <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
         <script src="map.js" defer></script>
         <script src="script.js" defer></script>
-        <script src="weatherData.js" defer></script>
     </head>
 
     <body>
@@ -101,7 +100,7 @@
                                     <input type="text" name="city-a-filter" id="city-a-filter" placeholder="Search for a city"
                                            aria-label="Search for a city" autocomplete="off" spellcheck="false">
                                 </div>
-                                <ul class="city-search-list" id="city-a-list" onchange="getWeather()">
+                                <ul class="city-search-list" id="city-a-list">
                                     <li class="city-search-option">Select a city</li>                                    
                                     <li data-value="0" class="city-search-option">New York, NY</li>
                                     <li data-value="1" class="city-search-option">Los Angeles, CA</li>
@@ -386,7 +385,7 @@
                                     <input type="text" name="city-b-filter" id="city-b-filter" placeholder="Search for a city"
                                            aria-label="Search for a city" autocomplete="off" spellcheck="false">
                                 </div>
-                                <ul class="city-search-list" id="city-b-list" onchange="getWeather()">
+                                <ul class="city-search-list" id="city-b-list">
                                         <li class="city-search-option">Select a city</li>
                                         <li data-value="0" class="city-search-option">New York, NY</li>
                                         <li data-value="1" class="city-search-option">Los Angeles, CA</li>

@@ -10,9 +10,6 @@ app.use(express.json());
 app.get("/", (req, res) => {
     res.sendFile(path.join(__dirname, "index.html"));
 });
-app.get("/weatherData.js", (req, res) => {
-    res.sendFile(path.join(__dirname, "weatherData.js"));
-});
 app.get("/style.css", (req, res) => {
     res.sendFile(path.join(__dirname, "style.css"));
 });
